@@ -1,0 +1,14 @@
+scikit-learn==1.5.2
+numpy>=1.26,<2.3
+pandas>=2.1
+scipy>=1.11
+statsmodels>=0.14
+catboost>=1.2
+lightgbm>=4.0
+xgboost>=2.0
+shap>=0.45
+networkx>=3.2
+matplotlib>=3.8
+openpyxl>=3.1
+pillow>=10.0
+python-docx>=1.1

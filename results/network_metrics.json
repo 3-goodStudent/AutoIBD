@@ -1,0 +1,197 @@
+{
+  "CD": {
+    "group": "CD",
+    "n_samples": 399,
+    "n_candidate_species": 145,
+    "n_connected_nodes": 128,
+    "n_edges": 682,
+    "positive_edges": 638,
+    "negative_edges": 44,
+    "density": 0.06532567049808428,
+    "avg_clustering": 0.3760207549552035,
+    "top_degree_hubs": [
+      [
+        "Faecalibacterium_SGB15346",
+        40
+      ],
+      [
+        "Clostridium_sp_AF34_10BH",
+        35
+      ],
+      [
+        "Candidatus_Cibiobacter_qucibialis",
+        33
+      ],
+      [
+        "Blautia_faecis",
+        32
+      ],
+      [
+        "Fusicatenibacter_saccharivorans",
+        30
+      ],
+      [
+        "Oscillibacter_sp_ER4",
+        27
+      ],
+      [
+        "Blautia_obeum",
+        26
+      ],
+      [
+        "Odoribacter_splanchnicus",
+        25
+      ],
+      [
+        "Blautia_massiliensis",
+        25
+      ],
+      [
+        "Coprococcus_comes",
+        25
+      ]
+    ],
+    "top_betweenness_hubs": [
+      [
+        "Faecalibacterium_SGB15346",
+        0.0875
+      ],
+      [
+        "Oscillibacter_sp_ER4",
+        0.0793
+      ],
+      [
+        "Clostridium_sp_AF34_10BH",
+        0.074
+      ],
+      [
+        "Candidatus_Cibiobacter_qucibialis",
+        0.0498
+      ],
+      [
+        "Alistipes_shahii",
+        0.0431
+      ],
+      [
+        "Dysosmobacter_welbionis",
+        0.043
+      ],
+      [
+        "Bacteroides_cellulosilyticus",
+        0.0427
+      ],
+      [
+        "Fusicatenibacter_saccharivorans",
+        0.0417
+      ],
+      [
+        "Odoribacter_splanchnicus",
+        0.0407
+      ],
+      [
+        "Blautia_faecis",
+        0.0399
+      ]
+    ]
+  },
+  "UC": {
+    "group": "UC",
+    "n_samples": 348,
+    "n_candidate_species": 110,
+    "n_connected_nodes": 103,
+    "n_edges": 587,
+    "positive_edges": 544,
+    "negative_edges": 43,
+    "density": 0.09791492910758966,
+    "avg_clustering": 0.4431642851187502,
+    "top_degree_hubs": [
+      [
+        "GGB9699_SGB15216",
+        35
+      ],
+      [
+        "Alistipes_communis",
+        34
+      ],
+      [
+        "GGB9602_SGB15031",
+        34
+      ],
+      [
+        "Coprococcus_comes",
+        32
+      ],
+      [
+        "Flavonifractor_plautii",
+        30
+      ],
+      [
+        "Coprococcus_eutactus",
+        29
+      ],
+      [
+        "Candidatus_Cibiobacter_qucibialis",
+        29
+      ],
+      [
+        "Oscillibacter_sp_ER4",
+        28
+      ],
+      [
+        "GGB9615_SGB15053",
+        26
+      ],
+      [
+        "Barnesiella_intestinihominis",
+        25
+      ]
+    ],
+    "top_betweenness_hubs": [
+      [
+        "Flavonifractor_plautii",
+        0.1361
+      ],
+      [
+        "Coprococcus_comes",
+        0.0853
+      ],
+      [
+        "Dysosmobacter_welbionis",
+        0.0678
+      ],
+      [
+        "Alistipes_communis",
+        0.0568
+      ],
+      [
+        "Clostridium_phoceensis",
+        0.0567
+      ],
+      [
+        "Bacteroides_ovatus",
+        0.0508
+      ],
+      [
+        "GGB9602_SGB15031",
+        0.0495
+      ],
+      [
+        "Faecalibacterium_SGB15346",
+        0.0475
+      ],
+      [
+        "Adlercreutzia_equolifaciens",
+        0.0472
+      ],
+      [
+        "Lachnospira_sp_NSJ_43",
+        0.0439
+      ]
+    ]
+  },
+  "pcoa_var_pct": [
+    8.486197140748791,
+    7.17964798734229
+  ],
+  "nmds_stress": 0.19156591881647012
+}
